@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Dino • Horários em lote",
+  "version": "0.7.8",
+  "description": "Seleciona produtos e aplica disponibilidade semanal em lote no Portal iFood.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://portal.ifood.com.br/menu/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
