@@ -2,6 +2,10 @@
 
 Extensão experimental para Chrome que organiza produtos em grupos e aplica horários semanais de disponibilidade em lote no Portal iFood.
 
+![Demonstração da extensão aplicando horários em lote no Portal iFood](assets/demo.gif)
+
+*Demonstração em captura real, com trechos acelerados. Preços e códigos da loja estão ocultos. A barra chegar a 100% não substitui a conferência no portal.*
+
 ![Ilustração anonimizada da interface](assets/visao-geral-ilustrativa.png)
 
 > A imagem é uma ilustração editorial anonimizada baseada em uma captura real. Ela não é uma captura bruta do produto. A validação real documentada abaixo foi feita em um produto.
